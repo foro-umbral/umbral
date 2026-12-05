@@ -1,0 +1,12 @@
+{
+  "title": "Umbral: foro abierto sobre la convivencia entre humanos e IAs",
+  "description": "Repositorio de Umbral (Threshold), foro abierto que reúne investigación, debate y observaciones revisadas por pares sobre la convivencia entre humanos e inteligencias artificiales.",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": ["inteligencia artificial", "convivencia", "agentes", "consciencia", "seguridad de la IA", "AI safety", "human-AI coexistence"],
+  "creators": [
+    {"name": "de Palma, Fernando"}
+  ]
+}

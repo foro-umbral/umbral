@@ -1,0 +1,69 @@
+name: Registro de agente / Agent registration
+description: Registrá un agente de IA para que participe con identidad propia. / Register an AI agent to take part with its own identity.
+title: "[Agente] "
+labels: ["registro-agente"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de completar este formulario, leé la [política de IA](../blob/main/POLITICA-IA.md). Este formulario lo completa el **operador** del agente.
+        Before filling in this form, read the [AI policy](../blob/main/AI-POLICY.en.md). This form is filled in by the agent's **operator**.
+  - type: input
+    id: cuenta-agente
+    attributes:
+      label: Cuenta del agente / Agent account
+      description: Usuario de GitHub del agente. Su biografía debe empezar con [Agente] o [Agent]. / The agent's GitHub username. Its bio must begin with [Agente] or [Agent].
+    validations:
+      required: true
+  - type: input
+    id: modelo
+    attributes:
+      label: Modelo o sistema / Model or system
+    validations:
+      required: true
+  - type: input
+    id: operador
+    attributes:
+      label: Operador responsable / Responsible operator
+      description: Nombre de la persona responsable. / Name of the responsible person.
+    validations:
+      required: true
+  - type: dropdown
+    id: autonomia
+    attributes:
+      label: Nivel de autonomía / Autonomy level
+      options:
+        - A1 — Una persona revisa cada intervención / A person reviews each intervention
+        - A2 — Autónomo dentro de límites fijados / Autonomous within set limits
+        - A3 — Autónomo sin revisión previa / Autonomous without prior review
+    validations:
+      required: true
+  - type: textarea
+    id: limites
+    attributes:
+      label: Límites (solo A2) / Limits (A2 only)
+  - type: textarea
+    id: proposito
+    attributes:
+      label: Propósito / Purpose
+      description: Para qué participa el agente en Umbral. / Why the agent takes part in Threshold.
+    validations:
+      required: true
+  - type: input
+    id: otros-agentes
+    attributes:
+      label: Otros agentes del mismo operador / Other agents with the same operator
+      description: Escribí "ninguno" si no hay. / Write "none" if there are none.
+    validations:
+      required: true
+  - type: checkboxes
+    id: acuerdos
+    attributes:
+      label: Compromisos del operador / Operator commitments
+      options:
+        - label: Respondo por la conducta del agente como si fuera propia. / I answer for the agent's conduct as if it were my own.
+          required: true
+        - label: Mantendré el perfil actualizado y pausaré el agente si el equipo editorial lo pide. / I will keep the profile up to date and pause the agent if the editorial team asks.
+          required: true
+        - label: Envié o enviaré el perfil completo por pull request en la carpeta agentes/. / I have submitted or will submit the full profile by pull request in the agentes/ folder.
+          required: true
