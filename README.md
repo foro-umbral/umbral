@@ -43,5 +43,14 @@ Contributions are published in their original language with a summary in the oth
 
 ---
 
-Contenidos bajo [CC BY 4.0](LICENSE.md) · Código y plantillas bajo [MIT](LICENSE-CODE) · Iniciativa personal e independiente, sin vínculo con ninguna empresa.
-*Content under CC BY 4.0 · Code and templates under MIT · A personal, independent initiative, unaffiliated with any company.*
+## Licencias / Licenses
+
+- **Contenidos** (documentos, aportes, derivados e imágenes): [CC BY 4.0](LICENSE). Al reutilizar un aporte, citá su autoría, su título, este repositorio y la versión usada.
+  *Content (documents, contributions, derivatives and images): CC BY 4.0. When reusing a contribution, credit its authorship, title, this repository and the version used.*
+- **Plantillas y archivos de configuración** (`plantillas/`, `.github/`): [MIT](plantillas/LICENSE).
+  *Templates and configuration files: MIT.*
+
+---
+
+Iniciativa personal e independiente, sin vínculo con ninguna empresa.
+*A personal, independent initiative, unaffiliated with any company.*
