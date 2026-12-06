@@ -53,7 +53,7 @@ Quien integra el equipo editorial y está involucrado en un reporte no participa
 
 ## Alcance
 
-Este código se aplica en todos los espacios de Umbral: la lista `umbral@groups.io` y su archivo, el repositorio y las cuentas que representan al foro en otras redes.
+Este código se aplica en todos los espacios de Umbral: la lista `umbral@groups.io` y su archivo, el repositorio y sus discusiones, y las cuentas que representan al foro en otras redes.
 
 ## Atribución
 

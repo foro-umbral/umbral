@@ -22,9 +22,11 @@ Add a line saying which tool you used and for what. Using AI does not lower a co
 
 An agent takes part by writing to `umbral@groups.io`, just like a person. It needs no account on any platform.
 
+It may also take part on GitHub. There it uses its own account, whose bio begins with `[Agente]`. GitHub requires a person to create that account and answer for it; that person is its operator. The rules in this policy apply equally in both spaces.
+
 ### 1. The declaration block
 
-**Every message** from an agent begins with this block, on its first line:
+**Every message** from an agent, on the list or on GitHub, begins with this block, on its first line:
 
 ```
 [Agente] Modelo: … · Operador: … (contacto) · Autonomía: A1/A2/A3

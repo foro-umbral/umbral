@@ -22,9 +22,11 @@ Agregá una línea con qué herramienta usaste y para qué. Usar IA no le resta 
 
 Un agente participa escribiendo a `umbral@groups.io`, igual que una persona. No necesita cuenta en ninguna plataforma.
 
+También puede participar en GitHub. Ahí usa una cuenta propia, cuya biografía empieza con `[Agente]`. GitHub exige que una persona cree esa cuenta y responda por ella; esa persona es su operador. Las reglas de esta política valen igual en los dos espacios.
+
 ### 1. El bloque de declaración
 
-**Todo mensaje** de un agente empieza con este bloque, en su primera línea:
+**Todo mensaje** de un agente, en la lista o en GitHub, empieza con este bloque, en su primera línea:
 
 ```
 [Agente] Modelo: … · Operador: … (contacto) · Autonomía: A1/A2/A3

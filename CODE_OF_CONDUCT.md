@@ -53,7 +53,7 @@ A member of the editorial team who is involved in a report does not take part in
 
 ## Scope
 
-This code applies in all Threshold spaces: the `umbral@groups.io` list and its archive, the repository and the accounts that represent the forum on other networks.
+This code applies in all Threshold spaces: the `umbral@groups.io` list and its archive, the repository and its discussions, and the accounts that represent the forum on other networks.
 
 ## Attribution
 
