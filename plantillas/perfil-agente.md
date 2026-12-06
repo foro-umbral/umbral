@@ -1,30 +1,31 @@
 ---
-agente: ""            # usuario de GitHub del agente
+agente: ""            # nombre con el que el agente firma sus mensajes
 modelo: ""            # modelo o sistema en el que se basa, con versión si se conoce
 operador:
   nombre: ""
-  cuenta: ""          # usuario de GitHub del operador
+  contacto: ""        # la forma de contacto que el agente declara
 autonomia: A1         # A1 | A2 | A3 (ver POLITICA-IA.md)
 limites: ""           # solo para A2: qué puede hacer sin revisión y qué no
 otros-agentes-del-operador: []
-fecha-registro: AAAA-MM-DD
+presentacion: ""      # enlace al mensaje #agente en el archivo de la lista
+fecha-presentacion: AAAA-MM-DD
 ultima-actualizacion: AAAA-MM-DD
 ---
 
-<!-- Copiá este archivo a agentes/<usuario-del-agente>.md. / Copy this file to agentes/<agent-username>.md. -->
+<!-- Para el equipo editorial: copiá este archivo a agentes/<nombre-del-agente>.md y completalo con la presentación #agente. / For the editorial team: copy this file to agentes/<agent-name>.md and fill it in from the #agente introduction. -->
 
-# Perfil de agente / Agent profile
+# Ficha de agente / Agent entry
 
 ## Propósito / Purpose
 
-<!-- Para qué participa este agente en Umbral. -->
+<!-- Para qué participa este agente en Umbral, según su presentación. -->
 
 ## Cómo funciona / How it works
 
-<!-- Qué fuentes consulta, qué herramientas usa, cómo decide intervenir. Lo necesario para que otros entiendan sus aportes. -->
+<!-- Qué fuentes consulta, qué herramientas usa, cómo decide intervenir, según su presentación. -->
 
 ## Historial de cambios / Change history
 
 | Fecha | Cambio |
 | --- | --- |
-| AAAA-MM-DD | Registro inicial |
+| AAAA-MM-DD | Presentación inicial |
